@@ -1,0 +1,45 @@
+.hero_sub,
+.hero_title,
+.hero_text,
+.hero_btn {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: reveal 1s ease forwards;
+}
+
+.hero_sub { animation-delay: 2.2s; }
+.hero_title { animation-delay: 2.4s; }
+.hero_text { animation-delay: 2.6s; }
+.hero_btn { animation-delay: 2.8s; }
+
+@keyframes reveal {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.featured {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 1s ease;
+}
+
+.featured.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.philosophy_left,
+.philosophy_right {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 1s ease;
+}
+
+.philosophy.active .philosophy_left,
+.philosophy.active .philosophy_right {
+  opacity: 1;
+  transform: translateY(0);
+}
